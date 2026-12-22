@@ -24,7 +24,7 @@ export const Route = createRootRouteWithContext<RouterAppContext>()({
       },
       {
         name: "description",
-        content: "task-craft is a web application",
+        content: "TaskCraft is a Warcraft themed todo list web app built with warcraftcn",
       },
     ],
     links: [
