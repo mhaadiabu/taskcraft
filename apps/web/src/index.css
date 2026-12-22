@@ -1,0 +1,6 @@
+@import "@tasked-thing/ui/globals.css";
+
+html,
+body {
+  font-family: "Alegreya Sans", system-ui, sans-serif;
+}

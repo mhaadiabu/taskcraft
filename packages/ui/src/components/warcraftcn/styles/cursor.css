@@ -1,0 +1,36 @@
+@import "../assets/asset-v1-a9b64b35785c32ea688c.css";
+
+@import "../assets/asset-v1-ff0df8ab466209e4fa57.css";
+
+@import "../assets/asset-v1-af608ee46accf0b3b892.css";
+
+@import "../assets/asset-v1-d2974b616a208f4d8de9.css";
+
+@import "./core.css";
+
+/* ============================================
+   Cursor FACTION VARIANTS
+   ============================================ */
+
+.wc-orc-cursor,
+.wc-orc-cursor * {
+  cursor: var(--wc-asset-v1-d2974b616a208f4d8de9), auto;
+}
+
+.wc-human-cursor,
+.wc-human-cursor * {
+  cursor: var(--wc-asset-v1-af608ee46accf0b3b892), auto;
+}
+
+.wc-elf-cursor,
+.wc-elf-cursor * {
+  cursor: var(--wc-asset-v1-ff0df8ab466209e4fa57), auto;
+}
+
+.wc-undead-cursor,
+.wc-undead-cursor *:not(input):not(textarea):not([contenteditable="true"]),
+.wc-undead-cursor input,
+.wc-undead-cursor textarea,
+.wc-undead-cursor [contenteditable="true"] {
+  cursor: var(--wc-asset-v1-a9b64b35785c32ea688c), auto;
+}

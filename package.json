@@ -1,0 +1,41 @@
+{
+  "name": "tasked-thing",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "vp run -r dev",
+    "build": "vp run -r build",
+    "check-types": "vp run -r check-types",
+    "check": "oxlint && oxfmt --write",
+    "lint": "vp lint",
+    "format": "vp fmt",
+    "staged": "vp staged",
+    "hooks:setup": "vp config",
+    "dev:web": "vp run --filter web dev:bare",
+    "dev:server": "vp run --filter hono dev:bare",
+    "db:generate": "vp run --filter @tasked-thing/db db:generate",
+    "deploy": "vp run --filter @tasked-thing/infra deploy",
+    "destroy": "vp run --filter @tasked-thing/infra destroy",
+    "env:generate": "varlock codegen --path ./apps/web/ && varlock codegen --path ./apps/server/ && varlock codegen --path ./packages/db/",
+    "postinstall": "varlock codegen --path ./apps/web/ && varlock codegen --path ./apps/server/ && varlock codegen --path ./packages/db/"
+  },
+  "dependencies": {
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "catalog:",
+    "@tasked-thing/config": "workspace:*",
+    "@types/node": "^26.6.6",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
+    "rolldown": "1.3.3",
+    "typescript": "catalog:",
+    "varlock": "catalog:",
+    "vite-plus": "1.7.0"
+  },
+  "packageManager": "pnpm@12.16.1"
+}

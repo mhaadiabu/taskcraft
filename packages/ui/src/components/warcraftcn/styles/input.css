@@ -1,0 +1,7 @@
+@import "../assets/asset-v1-9b5e31c80fdf990f25d0.css";
+
+@import "./core.css";
+
+.wc-input-border {
+  border-image-source: var(--wc-asset-v1-9b5e31c80fdf990f25d0);
+}

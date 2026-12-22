@@ -1,0 +1,3 @@
+{
+  "extends": "@tasked-thing/config/tsconfig.base.json"
+}

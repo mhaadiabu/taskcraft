@@ -1,0 +1,30 @@
+{
+  "name": "server",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsdown",
+    "check-types": "tsc --noEmit",
+    "compile": "bun build --compile --no-compile-autoload-dotenv --minify --sourcemap --bytecode ./src/index.ts --outfile server",
+    "env:generate": "varlock codegen"
+  },
+  "dependencies": {
+    "@hono/trpc-server": "^0.4.2",
+    "@tasked-thing/api": "workspace:*",
+    "@tasked-thing/auth": "workspace:*",
+    "@tasked-thing/db": "workspace:*",
+    "@trpc/server": "catalog:",
+    "better-auth": "catalog:",
+    "hono": "^4.13.21",
+    "varlock": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "catalog:",
+    "@tasked-thing/config": "workspace:*",
+    "@tasked-thing/infra": "workspace:*",
+    "@types/node": "^26.6.6",
+    "tsdown": "^0.23.7",
+    "typescript": "catalog:"
+  }
+}

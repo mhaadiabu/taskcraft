@@ -1,0 +1,23 @@
+{
+  "name": "@tasked-thing/api",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./*": "./src/*.ts"
+  },
+  "scripts": {
+    "check-types": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@tasked-thing/auth": "workspace:*",
+    "@tasked-thing/db": "workspace:*",
+    "@trpc/client": "catalog:",
+    "@trpc/server": "catalog:",
+    "drizzle-orm": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@tasked-thing/config": "workspace:*",
+    "typescript": "catalog:"
+  }
+}

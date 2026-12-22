@@ -1,0 +1,89 @@
+@import "../assets/asset-v1-223d4aa5d42366febc94.css";
+
+@import "../assets/asset-v1-dcf11676fee7ce2ba29d.css";
+
+@import "../assets/asset-v1-657d48bc889ae3177351.css";
+
+@import "../assets/asset-v1-23429f3d6985482711d0.css";
+
+@import "../assets/asset-v1-fb36b1f9041b3805592a.css";
+
+@import "../assets/asset-v1-0d9cd0180a399f6dacfb.css";
+
+@import "../assets/asset-v1-1cc0b384369700e584a1.css";
+
+@import "../assets/asset-v1-8730e0b49a1a7e3d08c6.css";
+
+@import "../assets/asset-v1-474ea00343b801cbe442.css";
+
+@import "../assets/asset-v1-f5ab8c5955b76fdc2ffa.css";
+
+@import "./core.css";
+
+/* checkbox.css */
+.wc-checkbox {
+  all: unset;
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  cursor: pointer;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  transition: border-color 0.15s ease;
+}
+
+.wc-checkbox:focus-visible {
+  outline: none;
+  border-color: hsl(45 100% 60%);
+  box-shadow: 0 0 0 3px hsl(45 100% 60% / 0.4);
+}
+
+.wc-checkbox[data-disabled] {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.wc-checkbox-default {
+  background-image: var(--wc-asset-v1-f5ab8c5955b76fdc2ffa);
+}
+.wc-checkbox-default[data-state="checked"] {
+  background-image: var(--wc-asset-v1-474ea00343b801cbe442);
+}
+
+/* Human faction */
+.wc-checkbox-human {
+  background-image: var(--wc-asset-v1-8730e0b49a1a7e3d08c6);
+}
+.wc-checkbox-human[data-state="checked"] {
+  background-image: var(--wc-asset-v1-1cc0b384369700e584a1);
+}
+
+/* Orc faction */
+.wc-checkbox-orc {
+  background-image: var(--wc-asset-v1-0d9cd0180a399f6dacfb);
+}
+.wc-checkbox-orc[data-state="checked"] {
+  background-image: var(--wc-asset-v1-fb36b1f9041b3805592a);
+}
+
+/* Elf faction */
+.wc-checkbox-elf {
+  background-image: var(--wc-asset-v1-23429f3d6985482711d0);
+}
+.wc-checkbox-elf[data-state="checked"] {
+  background-image: var(--wc-asset-v1-657d48bc889ae3177351);
+}
+
+/* Undead faction */
+.wc-checkbox-undead {
+  background-image: var(--wc-asset-v1-dcf11676fee7ce2ba29d);
+}
+.wc-checkbox-undead[data-state="checked"] {
+  background-image: var(--wc-asset-v1-223d4aa5d42366febc94);
+}
