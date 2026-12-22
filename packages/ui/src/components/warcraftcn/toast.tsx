@@ -5,7 +5,7 @@ import { motion } from "motion/react";
 import type React from "react";
 import { useEffect, useMemo, useState } from "react";
 import { toast } from "sonner";
-import { cn } from "@tasked-thing/ui/lib/utils";
+import { cn } from "@task-craft/ui/lib/utils";
 
 import "./styles/toast.css";
 

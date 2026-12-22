@@ -1,6 +1,6 @@
 import { cva, type VariantProps } from "class-variance-authority";
 import type * as React from "react";
-import { cn } from "@tasked-thing/ui/lib/utils";
+import { cn } from "@task-craft/ui/lib/utils";
 
 import "./styles/cursor.css";
 

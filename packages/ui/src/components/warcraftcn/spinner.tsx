@@ -1,6 +1,6 @@
 import type * as React from "react";
 import { SPINNER_PATH } from "./assets/spinner-path";
-import { cn } from "@tasked-thing/ui/lib/utils";
+import { cn } from "@task-craft/ui/lib/utils";
 import "./styles/spinner.css";
 
 const SPINNER_VIEW_BOX = "14 15.946284 187.21483 333.9404";
