@@ -1,4 +1,4 @@
 {
-  "extends": "@tasked-thing/config/tsconfig.base.json",
+  "extends": "@task-craft/config/tsconfig.base.json",
   "include": ["alchemy.run.ts"]
 }

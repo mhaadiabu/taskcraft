@@ -1,5 +1,5 @@
-import { createAuth as createConfiguredAuth } from "@tasked-thing/auth";
-import { type Database, createDb } from "@tasked-thing/db";
+import { createAuth as createConfiguredAuth } from "@task-craft/auth";
+import { type Database, createDb } from "@task-craft/db";
 
 import { ENV } from "./env.server";
 

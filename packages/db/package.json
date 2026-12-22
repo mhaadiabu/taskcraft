@@ -1,5 +1,5 @@
 {
-  "name": "@tasked-thing/db",
+  "name": "@task-craft/db",
   "type": "module",
   "exports": {
     ".": "./src/index.ts",
@@ -17,7 +17,7 @@
     "zod": "catalog:"
   },
   "devDependencies": {
-    "@tasked-thing/config": "workspace:*",
+    "@task-craft/config": "workspace:*",
     "drizzle-kit": "1.0.0-rc.5",
     "typescript": "catalog:",
     "varlock": "catalog:"

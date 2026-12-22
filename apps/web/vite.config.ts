@@ -22,9 +22,9 @@ export default defineConfig({
       registerType: "autoUpdate",
       workbox: { globPatterns: ["**/*.{js,css,html,png,svg,ico}"] },
       manifest: {
-        name: "tasked-thing",
-        short_name: "tasked-thing",
-        description: "tasked-thing - PWA Application",
+        name: "task-craft",
+        short_name: "task-craft",
+        description: "task-craft - PWA Application",
         theme_color: "#0c0c0c",
       },
       pwaAssets: { disabled: false, config: true },

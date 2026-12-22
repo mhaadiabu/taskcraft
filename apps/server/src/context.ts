@@ -1,4 +1,4 @@
-import type { Context as ApiContext } from "@tasked-thing/api/context";
+import type { Context as ApiContext } from "@task-craft/api/context";
 import type { Context as HonoContext } from "hono";
 
 import { getDb } from "./services";

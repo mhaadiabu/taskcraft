@@ -4,11 +4,11 @@ import z from "zod";
 
 import { authClient } from "@/lib/auth-client";
 
-import { Spinner } from "@tasked-thing/ui/components/warcraftcn/spinner";
-import { Label } from "@tasked-thing/ui/components/warcraftcn/label";
-import { Input } from "@tasked-thing/ui/components/warcraftcn/input";
-import { Button } from "@tasked-thing/ui/components/warcraftcn/button";
-import { triggerScrollToast } from "@tasked-thing/ui/components/warcraftcn/toast";
+import { Spinner } from "@task-craft/ui/components/warcraftcn/spinner";
+import { Label } from "@task-craft/ui/components/warcraftcn/label";
+import { Input } from "@task-craft/ui/components/warcraftcn/input";
+import { Button } from "@task-craft/ui/components/warcraftcn/button";
+import { triggerScrollToast } from "@task-craft/ui/components/warcraftcn/toast";
 
 export default function SignInForm({ onSwitchToSignUp }: { onSwitchToSignUp: () => void }) {
   const navigate = useNavigate({

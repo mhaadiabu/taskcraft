@@ -1,5 +1,5 @@
 {
-  "name": "@tasked-thing/api",
+  "name": "@task-craft/api",
   "type": "module",
   "exports": {
     ".": "./src/index.ts",
@@ -9,15 +9,15 @@
     "check-types": "tsc --noEmit"
   },
   "dependencies": {
-    "@tasked-thing/auth": "workspace:*",
-    "@tasked-thing/db": "workspace:*",
+    "@task-craft/auth": "workspace:*",
+    "@task-craft/db": "workspace:*",
     "@trpc/client": "catalog:",
     "@trpc/server": "catalog:",
     "drizzle-orm": "catalog:",
     "zod": "catalog:"
   },
   "devDependencies": {
-    "@tasked-thing/config": "workspace:*",
+    "@task-craft/config": "workspace:*",
     "typescript": "catalog:"
   }
 }

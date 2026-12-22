@@ -1,4 +1,4 @@
-import { todo } from "@tasked-thing/db/schema/todo";
+import { todo } from "@task-craft/db/schema/todo";
 import { eq } from "drizzle-orm";
 import z from "zod";
 

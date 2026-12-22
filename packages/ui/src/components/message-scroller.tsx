@@ -6,8 +6,8 @@ import {
   useMessageScrollerScrollable,
   useMessageScrollerVisibility,
 } from "@shadcn/react/message-scroller";
-import { Button } from "@tasked-thing/ui/components/button";
-import { cn } from "@tasked-thing/ui/lib/utils";
+import { Button } from "@task-craft/ui/components/button";
+import { cn } from "@task-craft/ui/lib/utils";
 import { ArrowDownIcon } from "lucide-react";
 import * as React from "react";
 

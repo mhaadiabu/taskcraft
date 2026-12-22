@@ -1,6 +1,6 @@
 import { drizzleAdapter } from "@better-auth/drizzle-adapter/relations-v2";
-import type { Database } from "@tasked-thing/db";
-import * as schema from "@tasked-thing/db/schema/auth";
+import type { Database } from "@task-craft/db";
+import * as schema from "@task-craft/db/schema/auth";
 import { betterAuth } from "better-auth";
 
 export type AuthConfig = {

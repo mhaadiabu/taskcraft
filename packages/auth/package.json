@@ -1,5 +1,5 @@
 {
-  "name": "@tasked-thing/auth",
+  "name": "@task-craft/auth",
   "type": "module",
   "exports": {
     ".": "./src/index.ts",
@@ -11,13 +11,13 @@
   "dependencies": {
     "@better-auth/core": "1.7.27",
     "@better-auth/drizzle-adapter": "1.7.27",
-    "@tasked-thing/db": "workspace:*",
+    "@task-craft/db": "workspace:*",
     "better-auth": "catalog:",
     "drizzle-orm": "catalog:",
     "zod": "catalog:"
   },
   "devDependencies": {
-    "@tasked-thing/config": "workspace:*",
+    "@task-craft/config": "workspace:*",
     "typescript": "catalog:"
   }
 }

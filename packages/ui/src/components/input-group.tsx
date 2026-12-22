@@ -1,9 +1,9 @@
 "use client";
 
-import { Button } from "@tasked-thing/ui/components/button";
-import { Input } from "@tasked-thing/ui/components/input";
-import { Textarea } from "@tasked-thing/ui/components/textarea";
-import { cn } from "@tasked-thing/ui/lib/utils";
+import { Button } from "@task-craft/ui/components/button";
+import { Input } from "@task-craft/ui/components/input";
+import { Textarea } from "@task-craft/ui/components/textarea";
+import { cn } from "@task-craft/ui/lib/utils";
 import { cva, type VariantProps } from "class-variance-authority";
 import * as React from "react";
 

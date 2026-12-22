@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import { Button } from "@tasked-thing/ui/components/warcraftcn/button";
+import { Button } from "@task-craft/ui/components/warcraftcn/button";
 
 export const Route = createFileRoute("/")({
   component: HomeComponent,

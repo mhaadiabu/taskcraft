@@ -1,5 +1,5 @@
 {
-  "name": "tasked-thing",
+  "name": "task-craft",
   "private": true,
   "workspaces": [
     "apps/*",
@@ -17,9 +17,9 @@
     "hooks:setup": "vp config",
     "dev:web": "vp run --filter web dev:bare",
     "dev:server": "vp run --filter hono dev:bare",
-    "db:generate": "vp run --filter @tasked-thing/db db:generate",
-    "deploy": "vp run --filter @tasked-thing/infra deploy",
-    "destroy": "vp run --filter @tasked-thing/infra destroy",
+    "db:generate": "vp run --filter @task-craft/db db:generate",
+    "deploy": "vp run --filter @task-craft/infra deploy",
+    "destroy": "vp run --filter @task-craft/infra destroy",
     "env:generate": "varlock codegen --path ./apps/web/ && varlock codegen --path ./apps/server/ && varlock codegen --path ./packages/db/",
     "postinstall": "varlock codegen --path ./apps/web/ && varlock codegen --path ./apps/server/ && varlock codegen --path ./packages/db/"
   },
@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@cloudflare/workers-types": "catalog:",
-    "@tasked-thing/config": "workspace:*",
+    "@task-craft/config": "workspace:*",
     "@types/node": "^26.6.12",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.98.0",

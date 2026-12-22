@@ -1,5 +1,5 @@
 import { Link, useNavigate } from "@tanstack/react-router";
-import { Button } from "@tasked-thing/ui/components/button";
+import { Button } from "@task-craft/ui/components/button";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -8,8 +8,8 @@ import {
   DropdownMenuLabel,
   DropdownMenuSeparator,
   DropdownMenuTrigger,
-} from "@tasked-thing/ui/components/dropdown-menu";
-import { Skeleton } from "@tasked-thing/ui/components/skeleton";
+} from "@task-craft/ui/components/dropdown-menu";
+import { Skeleton } from "@task-craft/ui/components/skeleton";
 
 import { authClient } from "@/lib/auth-client";
 

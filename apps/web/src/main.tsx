@@ -4,7 +4,7 @@ import ReactDOM from "react-dom/client";
 
 import { routeTree } from "./routeTree.gen";
 import { queryClient, trpc } from "./utils/trpc";
-import { Spinner } from "@tasked-thing/ui/components/warcraftcn/spinner";
+import { Spinner } from "@task-craft/ui/components/warcraftcn/spinner";
 
 const router = createRouter({
   routeTree,

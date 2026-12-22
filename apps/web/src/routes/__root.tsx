@@ -2,8 +2,8 @@ import type { QueryClient } from "@tanstack/react-query";
 import { ReactQueryDevtools } from "@tanstack/react-query-devtools";
 import { HeadContent, Outlet, createRootRouteWithContext } from "@tanstack/react-router";
 import { TanStackRouterDevtools } from "@tanstack/react-router-devtools";
-import { Toaster } from "@tasked-thing/ui/components/sonner";
-import { Cursor } from "@tasked-thing/ui/components/warcraftcn/cursor";
+import { Toaster } from "@task-craft/ui/components/sonner";
+import { Cursor } from "@task-craft/ui/components/warcraftcn/cursor";
 
 import { ThemeProvider } from "@/components/theme-provider";
 import type { trpc } from "@/utils/trpc";
@@ -20,11 +20,11 @@ export const Route = createRootRouteWithContext<RouterAppContext>()({
   head: () => ({
     meta: [
       {
-        title: "tasked-thing",
+        title: "TaskCraft",
       },
       {
         name: "description",
-        content: "tasked-thing is a web application",
+        content: "task-craft is a web application",
       },
     ],
     links: [

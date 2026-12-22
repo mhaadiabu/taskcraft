@@ -1,15 +1,15 @@
 import { useMutation, useQuery } from "@tanstack/react-query";
 import { createFileRoute } from "@tanstack/react-router";
-import { Button } from "@tasked-thing/ui/components/button";
+import { Button } from "@task-craft/ui/components/button";
 import {
   Card,
   CardContent,
   CardDescription,
   CardHeader,
   CardTitle,
-} from "@tasked-thing/ui/components/card";
-import { Checkbox } from "@tasked-thing/ui/components/checkbox";
-import { Input } from "@tasked-thing/ui/components/input";
+} from "@task-craft/ui/components/card";
+import { Checkbox } from "@task-craft/ui/components/checkbox";
+import { Input } from "@task-craft/ui/components/input";
 import { Loader2, Trash2 } from "lucide-react";
 import { useState, type FormEvent } from "react";
 

@@ -6,7 +6,7 @@ export default defineConfig({
   outDir: "./dist",
   clean: true,
   deps: {
-    alwaysBundle: [/@tasked-thing\/.*/],
+    alwaysBundle: [/@task-craft\/.*/],
     neverBundle: ["cloudflare:workers"],
   },
 });

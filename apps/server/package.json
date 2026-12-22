@@ -10,9 +10,9 @@
   },
   "dependencies": {
     "@hono/trpc-server": "^0.4.2",
-    "@tasked-thing/api": "workspace:*",
-    "@tasked-thing/auth": "workspace:*",
-    "@tasked-thing/db": "workspace:*",
+    "@task-craft/api": "workspace:*",
+    "@task-craft/auth": "workspace:*",
+    "@task-craft/db": "workspace:*",
     "@trpc/server": "catalog:",
     "better-auth": "catalog:",
     "hono": "^4.13.27",
@@ -21,8 +21,8 @@
   },
   "devDependencies": {
     "@cloudflare/workers-types": "catalog:",
-    "@tasked-thing/config": "workspace:*",
-    "@tasked-thing/infra": "workspace:*",
+    "@task-craft/config": "workspace:*",
+    "@task-craft/infra": "workspace:*",
     "@types/node": "^26.6.12",
     "tsdown": "^0.23.11",
     "typescript": "catalog:"

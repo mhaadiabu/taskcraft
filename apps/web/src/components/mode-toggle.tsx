@@ -1,10 +1,10 @@
-import { Button } from "@tasked-thing/ui/components/button";
+import { Button } from "@task-craft/ui/components/button";
 import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuTrigger,
-} from "@tasked-thing/ui/components/dropdown-menu";
+} from "@task-craft/ui/components/dropdown-menu";
 import { Moon, Sun } from "lucide-react";
 
 import { useTheme } from "@/components/theme-provider";

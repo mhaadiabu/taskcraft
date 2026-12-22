@@ -12,11 +12,11 @@
   },
   "iconLibrary": "lucide",
   "aliases": {
-    "components": "@tasked-thing/ui/components",
-    "utils": "@tasked-thing/ui/lib/utils",
-    "hooks": "@tasked-thing/ui/hooks",
-    "lib": "@tasked-thing/ui/lib",
-    "ui": "@tasked-thing/ui/components"
+    "components": "@task-craft/ui/components",
+    "utils": "@task-craft/ui/lib/utils",
+    "hooks": "@task-craft/ui/hooks",
+    "lib": "@task-craft/ui/lib",
+    "ui": "@task-craft/ui/components"
   },
   "menuColor": "default",
   "menuAccent": "subtle",

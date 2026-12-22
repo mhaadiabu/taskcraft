@@ -1,5 +1,5 @@
-import type { Session } from "@tasked-thing/auth";
-import type { Database } from "@tasked-thing/db";
+import type { Session } from "@task-craft/auth";
+import type { Database } from "@task-craft/db";
 
 export type Context = {
   session: Session | null;

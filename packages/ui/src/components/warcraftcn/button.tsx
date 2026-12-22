@@ -2,7 +2,7 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { Slot } from "radix-ui";
 import { Children, type ComponentProps, cloneElement, type ReactElement } from "react";
 
-import { cn } from "@tasked-thing/ui/lib/utils";
+import { cn } from "@task-craft/ui/lib/utils";
 
 import { TouchAction } from "./button-touch";
 

@@ -13,8 +13,8 @@
   "iconLibrary": "lucide",
   "aliases": {
     "components": "@/components",
-    "utils": "@tasked-thing/ui/lib/utils",
-    "ui": "@tasked-thing/ui/components",
+    "utils": "@task-craft/ui/lib/utils",
+    "ui": "@task-craft/ui/components",
     "lib": "@/lib",
     "hooks": "@/hooks"
   },

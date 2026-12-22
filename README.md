@@ -1,4 +1,4 @@
-# tasked-thing
+# task-craft
 
 This project was created with [Better-T-Stack](https://github.com/AmanVarshney01/create-better-t-stack), a modern TypeScript stack that combines React, TanStack Router, Hono, TRPC, and more.
 
@@ -68,7 +68,7 @@ npx shadcn@latest add accordion dialog popover sheet table -c packages/ui
 Import shared components like this:
 
 ```tsx
-import { Button } from "@tasked-thing/ui/components/button";
+import { Button } from "@task-craft/ui/components/button";
 ```
 
 ### Add app-specific blocks
@@ -118,7 +118,7 @@ cd packages/infra && pnpm exec alchemy deploy --stage production
 ## Project Structure
 
 ```
-tasked-thing/
+task-craft/
 ├── apps/
 │   ├── web/         # Frontend application (React + TanStack Router)
 │   └── server/      # Backend API (Hono, TRPC)

@@ -1,5 +1,5 @@
 {
-  "name": "@tasked-thing/infra",
+  "name": "@task-craft/infra",
   "private": true,
   "type": "module",
   "scripts": {
@@ -15,7 +15,7 @@
     "@alchemy.run/cloudflare": "2.0.0-beta.88",
     "@effect/platform-bun": "4.2.1",
     "@effect/platform-node": "4.2.1",
-    "@tasked-thing/config": "workspace:*",
+    "@task-craft/config": "workspace:*",
     "alchemy": "2.0.0-beta.88",
     "effect": "4.2.1",
     "typescript": "catalog:",
