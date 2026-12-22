@@ -15,7 +15,7 @@
     "@tasked-thing/db": "workspace:*",
     "@trpc/server": "catalog:",
     "better-auth": "catalog:",
-    "hono": "^4.13.21",
+    "hono": "^4.13.27",
     "varlock": "catalog:",
     "zod": "catalog:"
   },
@@ -23,8 +23,8 @@
     "@cloudflare/workers-types": "catalog:",
     "@tasked-thing/config": "workspace:*",
     "@tasked-thing/infra": "workspace:*",
-    "@types/node": "^26.6.6",
-    "tsdown": "^0.23.7",
+    "@types/node": "^26.6.12",
+    "tsdown": "^0.23.11",
     "typescript": "catalog:"
   }
 }

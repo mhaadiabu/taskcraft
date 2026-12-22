@@ -32,7 +32,7 @@ export default function SignInForm({ onSwitchToSignUp }: { onSwitchToSignUp: () 
             navigate({
               to: "/dashboard",
             });
-            triggerScrollToast({ message: "Sent", variant: "success" });
+            triggerScrollToast({ message: "Sign in successful.", variant: "success" });
           },
           onError: (error) => {
             triggerScrollToast({
