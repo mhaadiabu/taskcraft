@@ -1,0 +1,7 @@
+@import "../assets/asset-v1-3fc029cf9111dd6b1aec.css";
+
+@import "./core.css";
+
+.wc-dropdown-border {
+  border-image-source: var(--wc-asset-v1-3fc029cf9111dd6b1aec);
+}
