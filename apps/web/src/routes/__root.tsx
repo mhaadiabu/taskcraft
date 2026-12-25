@@ -26,13 +26,6 @@ export const Route = createRootRouteWithContext<RouterAppContext>()({
         name: "description",
         content: "TaskCraft is a Warcraft themed todo list web app built with warcraftcn",
       },
-    ],
-    links: [
-      {
-        rel: "icon",
-        href: "/favicon.ico",
-      },
-    ],
   }),
 });
 
