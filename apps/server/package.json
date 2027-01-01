@@ -3,7 +3,7 @@
   "type": "module",
   "main": "src/index.ts",
   "scripts": {
-    "build": "tsdown",
+    "build": "vp pack",
     "check-types": "tsc --noEmit",
     "compile": "bun build --compile --no-compile-autoload-dotenv --minify --sourcemap --bytecode ./src/index.ts --outfile server",
     "env:generate": "varlock codegen"
@@ -24,7 +24,6 @@
     "@task-craft/config": "workspace:*",
     "@task-craft/infra": "workspace:*",
     "@types/node": "^26.6.12",
-    "tsdown": "^0.23.11",
     "typescript": "catalog:"
   }
 }

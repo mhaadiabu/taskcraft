@@ -1,5 +1,6 @@
 import { cva, type VariantProps } from "class-variance-authority";
 import type * as React from "react";
+import { createContext, useContext } from "react";
 import { cn } from "@task-craft/ui/lib/utils";
 
 import "./styles/cursor.css";
@@ -19,6 +20,13 @@ const cursorVariants = cva("", {
   },
 });
 
+const CursorContext = createContext("");
+
+/** Returns the active cursor class so portaled UI can opt back into it. */
+export function useCursorClass() {
+  return useContext(CursorContext);
+}
+
 export interface CursorProps
   extends React.ComponentProps<"div">, VariantProps<typeof cursorVariants> {
   faction?: "default" | "orc" | "elf" | "human" | "undead";
@@ -26,15 +34,18 @@ export interface CursorProps
 
 export const Cursor: React.FC<CursorProps> = ({
   className,
-  faction = "default",
+  faction,
   children,
   ...props
 }) => {
-  const cursorClass = cursorVariants({ faction });
+  const inheritedClass = useContext(CursorContext);
+  const cursorClass = faction ? cursorVariants({ faction }) : inheritedClass;
 
   return (
-    <div className={cn("wc-cursor", cursorClass, className)} {...props}>
-      {children}
-    </div>
+    <CursorContext.Provider value={cursorClass}>
+      <div className={cn("wc-cursor", cursorClass, className)} {...props}>
+        {children}
+      </div>
+    </CursorContext.Provider>
   );
 };
